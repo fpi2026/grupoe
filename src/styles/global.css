@@ -12,20 +12,21 @@
 
 /* ---------- Variables de tema ---------- */
 :root {
-  --bg: #f1ece1;
-  --surface: #e7e0d0;
-  --card: #f8f5ee;
-  --ink: #1c2620;
-  --muted: #4c564f;
-  --line: #cfc6b3;
-  --forest: #2d5a35;
-  --on-forest: #f6f2e8;
-  --wood: #8a5a36;
-  --amber: #d9962e;
-  --amber-ink: #8a5410;
-  --btn: #2d5a35;
-  --btn-ink: #f6f2e8;
-  --fog: rgba(246, 242, 233, 0.55);
+    /* Día nublado de bosque: grises verdosos, helecho y musgo */
+  --bg: #e4eae6;
+  --surface: #d3dcd6;
+  --card: #f1f5f2;
+  --ink: #17231c;
+  --muted: #475a4e;
+  --line: #bccac1;
+  --forest: #2a5a3a;
+  --on-forest: #f1f5f2;
+  --wood: #6b5a45;
+  --amber: #8fae7a;
+  --amber-ink: #3d6b3f;
+  --btn: #2a5a3a;
+  --btn-ink: #f1f5f2;
+  --fog: rgba(226, 234, 229, 0.65);
   /* Para mostrar u ocultar elementos según el tema (como en el diseño) */
   --day: 1;
   --night: 0;
