@@ -10,6 +10,13 @@ interface Props {
 const { lang } = Astro.props;
 const t = useTranslations(lang);
 const heading = 'text-xs font-bold tracking-[.14em] uppercase text-muted';
+
+const team = [
+	'Juan Rodrigo Quintana Torres',
+	'Julio César Castillo Marroquín',
+	'Paola Melissa Hernández Alvarado',
+	'Josué Natán García Hernández',
+];
 ---
 
 <footer class="border-t border-line bg-surface transition-[background] duration-[.6s]">
@@ -37,6 +44,12 @@ const heading = 'text-xs font-bold tracking-[.14em] uppercase text-muted';
 			<span>{t('footer.registry')}</span>
 			<a href={localizedPath('sostenibilidad', lang, '#aire')}>{t('footer.air')}</a>
 		</div>
+	</div>
+	<div class="container-site border-t border-line py-5 text-[13.5px] text-muted">
+		<strong class={heading}>{t('footer.team')}</strong>
+		<p class="m-0 mt-2 flex flex-wrap gap-x-5 gap-y-1">
+			{team.map((name) => <span>{name}</span>)}
+		</p>
 	</div>
 	<div class="container-site flex flex-wrap justify-between gap-x-8 gap-y-3 border-t border-line pt-5 pb-24 text-[13.5px] text-muted">
 		<span>© {t('site.name')}</span>

@@ -85,6 +85,7 @@ export const ui = {
 		'footer.registry': 'Registro Nacional de Turismo: en trámite',
 		'footer.air': 'Calidad del aire (UES · AireSV)',
 		'footer.academic': 'Propuesta académica – UES-FMOcc',
+		'footer.team': 'Integrantes del Grupo E',
 	},
 	en: {
 		'site.name': 'Cabañas Alpinas El Limo',
