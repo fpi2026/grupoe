@@ -6,6 +6,7 @@ import desayuno from '../../assets/img/desayuno.jpg';
 import { gastronomia } from '../../data/gastronomia';
 import { en, foto, menuGastronomia as menu } from '../../data/editable';
 import { contact, type Lang } from '../../i18n/ui';
+import { withBase } from '../../i18n/utils';
 
 interface Props {
 	lang: Lang;
@@ -67,6 +68,17 @@ const wa = `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(c.cta.me
 				/>
 			))
 		}
+		<video
+			class="aspect-[4/3] w-full rounded-lg object-cover"
+			src={withBase('videos/desayuno.mp4')}
+			poster={withBase('videos/desayuno-poster.jpg')}
+			autoplay
+			muted
+			loop
+			playsinline
+			preload="metadata"
+			aria-label={lang === 'es' ? 'Video del desayuno en El Limo' : 'Video of breakfast at El Limo'}
+		></video>
 	</section>
 
 	<section class="container-site pb-[clamp(72px,9vw,128px)]">
