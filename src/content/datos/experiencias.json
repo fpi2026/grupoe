@@ -123,6 +123,26 @@
 				"es": "Colección de amonitas fósiles pulidas sobre una mesa",
 				"en": "Collection of polished fossil ammonites on a table"
 			}
+		},
+		{
+			"titulo": {
+				"es": "Visitas educativas",
+				"en": "Educational visits"
+			},
+			"texto": {
+				"es": "Jornada guiada para centros escolares: caminata interpretativa por el bosque y la cascada, recorrido por el Museo Geológico y Paleontológico, fichas de trabajo y un compromiso personal de conservación.",
+				"en": "A guided day for schools: an interpretive walk through the forest and waterfall, a tour of the Geological and Paleontological Museum, worksheets and a personal conservation pledge."
+			},
+			"duracion": {
+				"es": "Jornada de 10:00 a 14:30 (ajustable)",
+				"en": "Day program, 10:00 a.m. to 2:30 p.m. (adjustable)"
+			},
+			"dificultad": "",
+			"foto": "img/estudiantes.jpg",
+			"alt": {
+				"es": "Grupo de estudiantes durante una visita a El Limo",
+				"en": "Group of students during a visit to El Limo"
+			}
 		}
 	]
 }
