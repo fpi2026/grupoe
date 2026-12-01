@@ -123,6 +123,7 @@ export const ui = {
 		'footer.hours': `Open ${horario('en')}`,
 		'footer.credentials': 'Credentials',
 		'footer.seal': 'Environmental Seal NTS 13.11.14:25',
+		'footer.team': 'Group E members',
 		'footer.registry': 'National Tourism Registry: in process',
 		'footer.air': 'Air quality (UES · AireSV)',
 		'footer.academic': 'Academic proposal – UES-FMOcc',
